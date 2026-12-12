@@ -1,0 +1,13 @@
+{
+  "name": "@ripple/playground",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --base ./",
+    "preview": "vite preview",
+    "test": "node --test"
+  },
+  "dependencies": { "@ripple/client": "0.2.0" },
+  "devDependencies": { "typescript": "5.8.3", "vite": "7.3.8" }
+}

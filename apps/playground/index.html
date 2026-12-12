@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customer orders · Ripple TypeScript Playground</title>
+<link rel="icon" href="./logo.svg">
+<link rel="stylesheet" href="./src/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/inter@5.2.5/index.css" media="print" onload="this.media='all'">
+<script defer src="https://cdn.jsdelivr.net/npm/prismjs@1.30.0/prism.min.js" data-manual></script>
+<script defer src="https://cdn.jsdelivr.net/npm/prismjs@1.30.0/components/prism-typescript.min.js"></script>
+<script async src="https://cdn.jsdelivr.net/npm/typescript@5.8.3/lib/typescript.js" id="compiler"></script>
+<script type="module" src="./src/main.js"></script>
+</head>
+<body>
+<header class="bar">
+  <button class="icon mobile" data-icon="menu" title="Open menu" id="menu"></button>
+  <a href="./" class="brand"><img src="logo.svg" alt="" width="35" height="35">Ripple</a>
+  <span class="version">v0.2.0</span>
+  <span class="divider"></span><span class="playground">API Playground</span>
+  <div class="grow"></div>
+  <button class="icon" id="theme" title="Dark theme" data-icon="moon"></button>
+  <span class="divider right"></span>
+  <button class="simple" id="docs" data-icon="book">Docs</button>
+  <button class="outline" id="share" data-icon="share">Share</button>
+</header>
+<div class="layout">
+<div id="scrim" hidden></div>
+<aside>
+  <div class="search"><span data-icon="search"></span><input id="search" type="search" placeholder="Search..." aria-label="Search examples and API"><kbd>/</kbd></div>
+  <nav aria-label="Library">
+    <section><h2>Examples</h2><div id="examples"></div></section>
+    <section><h2>API Reference</h2><div id="api"></div></section>
+    <p id="no-results" hidden>No matches found.</p>
+  </nav>
+  <div class="side-foot"><a class="simple" id="download-client" download="ripple.ts" data-icon="download">Download library</a></div>
+</aside>
+<main>
+  <div class="intro">
+    <div><h1 id="title">Customer orders</h1><p id="description"></p></div>
+    <div class="actions">
+      <button class="outline" id="restore" data-icon="undo" title="Restore original example">Reset</button>
+      <button class="primary" id="run" data-icon="play"><span id="run-label">Run</span><kbd id="key">Ctrl ↵</kbd></button>
+    </div>
+  </div>
+  <div class="workspace">
+    <section class="panel source">
+      <div class="toolbar">
+        <span class="label"><b class="ts-mark">TS</b>TypeScript</span>
+        <div class="grow"></div>
+        <button class="icon" data-icon="copy" id="copy" title="Copy code"></button>
+        <button class="icon expand" data-icon="expand" title="Expand editor"></button>
+      </div>
+      <div class="editing">
+        <div id="lines" aria-hidden="true"></div>
+        <pre aria-hidden="true"><code id="highlight"></code></pre>
+        <textarea id="editor" aria-label="TypeScript editor" spellcheck="false" wrap="off" autocomplete="off" autocapitalize="off" autocorrect="off"></textarea>
+      </div>
+      <div class="editor-foot"><span id="position"></span><span id="changed" hidden>Edited</span><div class="grow"></div><span>Spaces: 2</span><span id="language">UTF-8</span></div>
+    </section>
+    <section class="panel results" aria-label="Query results">
+      <div class="toolbar">
+        <span class="label" data-icon="table">Results <span id="total">0</span></span>
+        <div class="grow"></div>
+        <button class="icon" id="clear" data-icon="trash" title="Clear results"></button>
+        <button class="icon expand" data-icon="expand" title="Expand results"></button>
+      </div>
+      <div id="sets"></div>
+      <div id="status" role="status"></div>
+    </section>
+  </div>
+</main>
+</div>
+<dialog id="manual" aria-labelledby="doc-title">
+  <div class="doc-top"><span class="label" data-icon="book">Ripple docs</span><button class="icon" data-icon="x" title="Close documentation"></button></div>
+  <div class="doc-body"></div>
+</dialog>
+<dialog id="confirm" aria-labelledby="confirm-title"><h2 id="confirm-title">Reset this example?</h2><p>Your changes to this TypeScript example will be discarded.</p><form method="dialog"><button class="outline" value="cancel">Cancel</button><button class="primary" value="reset">Reset example</button></form></dialog>
+<dialog id="share-box" aria-labelledby="share-title"><h2 id="share-title">Share example</h2><p>The link includes your current code. Anyone opening it needs access to this playground.</p><input readonly aria-label="Example link"><form method="dialog"><button class="outline">Close</button><button class="primary" type="button" id="copy-url" data-icon="copy">Copy link</button></form></dialog>
+<div id="toast" role="status" hidden></div>
+</body>
+</html>
